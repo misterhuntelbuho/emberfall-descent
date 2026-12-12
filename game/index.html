@@ -1,0 +1,34 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Emberfall Descent — a roguelike deckbuilder</title>
+<link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 100 100'%3E%3Ctext y='.9em' font-size='90'%3E🔥%3C/text%3E%3C/svg%3E">
+<link rel="stylesheet" href="style.css">
+</head>
+<body>
+<div id="app">
+  <header id="topbar">
+    <div id="brand">🔥 EMBERFALL DESCENT</div>
+    <div id="run-stats"></div>
+    <div id="relics" title="Relics"></div>
+    <button id="deck-button" type="button">🂠 Deck <span id="deck-count">10</span></button>
+  </header>
+  <main id="stage"></main>
+  <div id="toast" aria-live="polite"></div>
+  <div id="deck-overlay" hidden>
+    <div class="overlay-panel">
+      <h2>Your deck</h2>
+      <div id="deck-list"></div>
+      <button id="deck-close" type="button">Close (Esc)</button>
+    </div>
+  </div>
+</div>
+<script src="src/cards.js"></script>
+<script src="src/map.js"></script>
+<script src="src/battle.js"></script>
+<script src="src/render.js"></script>
+<script src="src/game.js"></script>
+</body>
+</html>
